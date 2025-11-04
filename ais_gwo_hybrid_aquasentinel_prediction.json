@@ -1,0 +1,11 @@
+{
+    "Model": "AIS + GWO Hybrid CNN-LSTM",
+    "Metrics": {
+        "MSE": 0.24056905508041382,
+        "MAE": 0.48038867115974426,
+        "R2": 0.00031816959381103516
+    },
+    "Total_Samples": 2011,
+    "Predicted_Safe": 0,
+    "Predicted_Unsafe": 2011
+}
